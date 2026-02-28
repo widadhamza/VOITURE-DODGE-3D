@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voiture 3D - Publication</title>
+
+<!-- Librairie model-viewer -->
+<script type="module"
+src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+</script>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(135deg,#1e1e2f,#2a2a40);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  color:white;
+}
+
+.card{
+  background:#ffffff10;
+  backdrop-filter:blur(15px);
+  border-radius:20px;
+  width:90%;
+  max-width:600px;
+  padding:20px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.4);
+  text-align:center;
+}
+
+h2{
+  margin-bottom:5px;
+}
+
+.price{
+  color:#00ffcc;
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+model-viewer{
+  width:100%;
+  height:350px;
+  border-radius:15px;
+  background:#00000020;
+}
+
+.features{
+  margin-top:15px;
+  text-align:left;
+}
+
+.features li{
+  margin:5px 0;
+}
+
+button{
+  margin-top:15px;
+  padding:12px 25px;
+  border:none;
+  border-radius:10px;
+  background:#00ffcc;
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#00ccaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>🚗 Dodge Challenger SRT8</h2>
+  <div class="price">Prix : 64 500 €</div>
+
+  <!-- Modèle 3D -->
+  <model-viewer
+    src="2015 Dodge Challenger.glb"
+    alt="Voiture 3D"
+    auto-rotate
+    camera-controls
+    shadow-intensity="1"
+    exposure="1"
+    ar>
+  </model-viewer>
+
+  <ul class="features">
+    <li>✔️ 425 chevaux</li>
+    <li>✔️ 270 km/h </li>
+    <li>✔️ automobile americaine et une division de Stellantis</li>
+    <li>✔️ Intérieur Sieges Sport</li>
+    <li>✔️ Moteur 6.1 SRT HEMI V8 (425)</li>
+  </ul>
+
+  <button onclick="contact()">Contacter le vendeur</button>
+</div>
+
+<script>
+function contact(){
+  alert("Merci ! Le vendeur vous contactera bientôt.");
+}
+</script>
+
+</body>
+</html>
